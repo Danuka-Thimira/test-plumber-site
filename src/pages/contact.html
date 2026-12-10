@@ -1,0 +1,97 @@
+<section class="hero hero--split" data-enter aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero-text grid hero-split">
+      <div class="hero-copy span-6">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="{{ROOT}}">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <h1 id="hero-h">Contact SOC Plumbers</h1>
+        <p class="t-lead">Request plumbing service in Nevada. Send a service request and the business will reply.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#request">Request service<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="mailto:hello@socplumbers.example">Email us</a>
+        </div>
+      </div>
+      <div class="hero-visual frame frame--photo span-6 start-7">
+        <img class="frame__img" src="{{ROOT}}assets/img/photo-f198938023.webp" srcset="{{ROOT}}assets/img/photo-f198938023-500.webp 500w, {{ROOT}}assets/img/photo-f198938023-960.webp 960w, {{ROOT}}assets/img/photo-f198938023.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="1910" alt="Brass shutoff valves and supply pipes in a utility room" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="plumbing valves">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="request" aria-labelledby="request-h">
+  <div class="wrap">
+    <div class="grid">
+      <div class="span-7">
+        <div class="section-head">
+          <h2 id="request-h">Send a service request</h2>
+          <p>Tell us what is happening and where the property is. Fields marked with an asterisk are required.</p>
+        </div>
+        <form class="form" action="mailto:hello@socplumbers.example" method="post" enctype="text/plain" data-form>
+          <label class="field">Name *
+            <input type="text" name="name" autocomplete="name" aria-describedby="name-error" required>
+            <span class="field__error" id="name-error" hidden>Enter your name.</span>
+          </label>
+          <label class="field">Phone *
+            <input type="tel" name="phone" autocomplete="tel" aria-describedby="phone-error" required>
+            <span class="field__error" id="phone-error" hidden>Enter a phone number.</span>
+          </label>
+          <label class="field field--full">Email
+            <input type="email" name="email" autocomplete="email" aria-describedby="email-error">
+            <span class="field__error" id="email-error" hidden>Enter a valid email address.</span>
+          </label>
+          <label class="field">Service
+            <select name="service">
+              <option value="">Choose a service</option>
+              <option>Emergency plumbing</option>
+              <option>Leak detection &amp; repair</option>
+              <option>Drain cleaning</option>
+              <option>Water heater repair &amp; installation</option>
+              <option>Bathroom &amp; kitchen plumbing</option>
+              <option>Pipe repair &amp; repiping</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label class="field">City or ZIP
+            <input type="text" name="location" autocomplete="address-level2">
+          </label>
+          <label class="field field--full">What do you need?
+            <textarea name="message" rows="5"></textarea>
+          </label>
+          <div class="btn-row">
+            <button class="btn btn--primary" type="submit">Send request<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button>
+          </div>
+          <p class="form__status" data-form-status role="status" aria-live="polite"></p>
+          <p class="t-small muted">Do not use this form for a gas leak or an immediate danger. Call the emergency number when it is published.</p>
+        </form>
+      </div>
+      <aside class="span-4 start-9" aria-labelledby="details-h">
+        <div class="card">
+          <h3 id="details-h">Business details</h3>
+          <div data-content-slot="contact-details">
+            <p>Send the form or email us to book. Tell us what's wrong and where you are.</p>
+            <p>Urgent calls get priority.</p>
+          </div>
+          <p><a class="link" href="mailto:hello@socplumbers.example">Email us</a></p>
+          <p class="t-small">Service area: Nevada</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section ground-surface" id="area" aria-labelledby="area-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="area-h">Where we work</h2>
+    </div>
+    <p class="area-name">Nevada</p>
+    <div data-content-slot="service-area">
+      <p>We work across Nevada. Send your city or ZIP and we'll confirm the visit.</p>
+      <p>Urgent calls get priority. We'll tell you the soonest time we can be there.</p>
+      <p>Not sure if you're in range? Ask. We'd rather check than guess.</p>
+    </div>
+  </div>
+</section>

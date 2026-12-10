@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-US" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<meta name="robots" content="{{ROBOTS}}">
+{{CANONICAL_TAG}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SOC Plumbers">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:url" content="{{OG_URL}}">
+<meta property="og:image" content="{{OG_IMAGE}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ROOT}}assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f3f1ec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ROOT}}assets/system.css">
+<link rel="stylesheet" href="{{ROOT}}assets/ui/cards.css">
+<link rel="stylesheet" href="{{ROOT}}assets/motion/motion.css">
+<link rel="stylesheet" href="{{ROOT}}assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="{{ROOT}}assets/layout/layout.css">
+<link rel="stylesheet" href="{{ROOT}}assets/icons/icon.css">
+<link rel="stylesheet" href="{{ROOT}}assets/site.css">
+<style>
+:root {
+  --p-bg: #f3f1ec; --p-surface: #e6e2d9; --p-ink: #1d2530; --p-muted: #5a6270;
+  --p-accent: #2c5877; --p-accent-ink: #ffffff; --p-action: #2c5877; --p-action-ink: #ffffff;
+  --p-inv-bg: #1d2530; --p-inv-surface: #29313b; --p-inv-ink: #f3f1ec; --p-inv-muted: #9a9d9f;
+  --p-inv-accent: #f3f1ec; --p-inv-accent-ink: #1d2530; --p-inv-action: #f3f1ec; --p-inv-action-ink: #1d2530;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('has-reveal');setTimeout(()=>{if(!document.documentElement.classList.contains('reveal-ready'))document.documentElement.classList.remove('has-reveal')},2500)</script>
+<noscript><style>[data-reveal]{opacity:1!important;transform:none!important}.quote::before{transform:none!important}</style></noscript>
+{{SCHEMA}}
+</head>
+<body>
+<!-- type: service
+     deal: hero photo, nav split, close photo, footer columns, rhythm surface-pairs, buttons block, mark ring
+     palette: linen-harbour; type: Schibsted Grotesk
+     content: page shells only; section copy to be added section by section -->
+{{HEADER}}
+<main id="top">
+{{CONTENT}}
+</main>
+{{FOOTER}}
+<script type="module" src="{{ROOT}}assets/system.js"></script>
+<script type="module" src="{{ROOT}}assets/motion/motion.js"></script>
+<script type="module" src="{{ROOT}}assets/layout/layout.js"></script>
+<script type="module" src="{{ROOT}}assets/site.js"></script>
+</body>
+</html>

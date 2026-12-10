@@ -1,0 +1,141 @@
+<section class="hero hero--photo" data-enter data-calm="left" aria-labelledby="hero-h">
+  <picture class="hero__bg" data-phone-fill>
+    <source media="(max-width: 639px)" srcset="{{SERVICE_SRCSET}}" sizes="100vw">
+    <img src="{{ROOT}}assets/img/{{SERVICE_PHOTO}}" srcset="{{SERVICE_SRCSET}}" sizes="100vw" width="{{SERVICE_WIDTH}}" height="{{SERVICE_HEIGHT}}" alt="{{SERVICE_ALT}}" fetchpriority="high" decoding="async" data-source="stand-in" data-subject="{{SERVICE_SUBJECT}}">
+  </picture>
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="hero__text">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="{{ROOT}}">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="{{ROOT}}services/">Services</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">{{SERVICE_NAME}}</span>
+        </nav>
+        <h1 id="hero-h">{{SERVICE_H1}}</h1>
+        <p class="hero__lead">{{SERVICE_LEAD}}</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="{{ROOT}}contact/">Request service<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--secondary" href="#overview">What this covers</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="overview" aria-labelledby="overview-h">
+  <div class="wrap">
+    <div class="grid fill">
+      <div class="span-6">
+        <div class="section-head">
+          <h2 id="overview-h">What this service covers</h2>
+        </div>
+        <div data-content-slot="overview">
+          {{SERVICE_OVERVIEW}}
+        </div>
+      </div>
+      <div class="frame frame--photo frame--fill span-6 start-7">
+        <img class="frame__img" src="{{ROOT}}assets/img/{{OVERVIEW_PHOTO}}" srcset="{{OVERVIEW_SRCSET}}" sizes="(max-width: 1023px) 100vw, 50vw" width="{{OVERVIEW_WIDTH}}" height="{{OVERVIEW_HEIGHT}}" alt="{{OVERVIEW_ALT}}" loading="lazy" decoding="async" data-source="stand-in" data-subject="{{OVERVIEW_SUBJECT}}">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section ground-surface" id="includes" aria-labelledby="includes-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="includes-h">What is included. <span class="muted">The work and the parts of a {{SERVICE_NAME_LOWER}} visit.</span></h2>
+    </div>
+    <div class="grid">
+      <article class="card card--open span-4">
+        <h3>Assessment</h3>
+        <div data-content-slot="includes-1">
+          <p>We check the fixture, the pipes around it, and what you've noticed. You get a clear cause and a price before work starts.</p>
+        </div>
+      </article>
+      <article class="card card--open span-4">
+        <h3>Repair or installation</h3>
+        <div data-content-slot="includes-2">
+          <p>We use parts that fit the job. We test the repair under normal use before we call it done.</p>
+        </div>
+      </article>
+      <article class="card card--open span-4">
+        <h3>After the visit</h3>
+        <div data-content-slot="includes-3">
+          <p>We clean up and tell you what to watch for. If something isn't right, call us.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process" aria-labelledby="process-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="process-h">How service works</h2>
+    </div>
+    <div class="grid">
+      <article class="card card--open span-4">
+        <h3>1. Request service</h3>
+        <div data-content-slot="process-1">
+          <p>Call or send the form. Tell us what's wrong and where you are. If water is running, we'll help you shut it off first.</p>
+        </div>
+      </article>
+      <article class="card card--open span-4">
+        <h3>2. Diagnose the problem</h3>
+        <div data-content-slot="process-2">
+          <p>We look before we quote. You get the cause, the options, and a price. No work starts until you say go.</p>
+        </div>
+      </article>
+      <article class="card card--open span-4">
+        <h3>3. Complete the work</h3>
+        <div data-content-slot="process-3">
+          <p>We do the repair, test it, and clean up. Then we tell you what we did and what to watch for.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section ground-surface" id="questions" aria-labelledby="questions-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="questions-h">Questions about {{SERVICE_NAME_LOWER}}</h2>
+    </div>
+    <div class="faq">
+      <div class="faq__item">
+        <h3>When should I request this service?</h3>
+        <div data-content-slot="faq-1">
+          {{SERVICE_WHEN}}
+        </div>
+      </div>
+      <div class="faq__item">
+        <h3>Which parts of Nevada do you cover?</h3>
+        <div data-content-slot="faq-2">
+          <p>We work across Nevada. Send your city or ZIP and we'll confirm. We'd rather check than guess.</p>
+        </div>
+      </div>
+      <div class="faq__item">
+        <h3>How do I request {{SERVICE_NAME_LOWER}}?</h3>
+        <div data-content-slot="faq-3">
+          <p>Call or send the contact form. Tell us what's happening, your city or ZIP, and a photo if you have one. We'll reply with the next step.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="related" aria-labelledby="related-h">
+  <div class="wrap">
+    <div class="section-head--split">
+      <div>
+        <h2 id="related-h">Related services</h2>
+      </div>
+      <a class="btn btn--secondary" href="{{ROOT}}services/">All services</a>
+    </div>
+    <div class="grid">
+      {{RELATED_CARDS}}
+    </div>
+  </div>
+</section>
