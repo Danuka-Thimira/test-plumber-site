@@ -159,6 +159,8 @@ vite.config.ts.timestamp-*
 # Project-specific
 /.shots/
 /.taste-skill/
+/dist/
+/public/
 /.DS_Store
 Thumbs.db
 desktop.ini

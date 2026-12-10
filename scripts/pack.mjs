@@ -12,7 +12,9 @@ import { join } from "node:path";
 */
 
 const root = process.cwd();
-const dist = join(root, "dist");
+// Optional output folder, e.g. `node scripts/pack.mjs public`. Defaults to dist/.
+const outDir = process.argv[2] || "dist";
+const dist = join(root, outDir);
 
 const pages = ["index.html", "404.html", "sitemap.xml", "robots.txt"];
 const routes = ["about", "contact", "credits", "privacy", "services", "terms", "thank-you"];
@@ -48,5 +50,5 @@ for (const file of pages) cpSync(join(root, file), join(dist, file));
 for (const dir of routes) cpSync(join(root, dir), join(dist, dir), { recursive: true });
 for (const file of assets) cpSync(join(root, file), join(dist, file), { recursive: true });
 
-console.log(`Packed dist/ with ${pages.length} root files, ${routes.length} route folders, and ${assets.length} asset entries.`);
-console.log("Upload the contents of dist/ — not the project root.");
+console.log(`Packed ${outDir}/ with ${pages.length} root files, ${routes.length} route folders, and ${assets.length} asset entries.`);
+console.log(`Upload the contents of ${outDir}/ — not the project root.`);
